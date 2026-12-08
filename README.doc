@@ -1,0 +1,108 @@
+
+# Income & Expense Tracker
+
+## Project Overview
+
+Income & Expense Tracker is a responsive web application
+developed using HTML, CSS and JavaScript.
+
+It helps users record their daily income and expenses,
+calculate their remaining balance and manage transactions.
+
+## Live Demo
+
+Live Website: ADD_YOUR_DEPLOYED_WEBSITE_LINK_HERE
+
+
+
+## Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript (ES6+)
+- VS Code
+- Git and GitHub
+
+## Features
+
+- Add income transactions.
+- Add expense transactions.
+- Enter description, amount, category and date.
+- View total income.
+- View total expenses.
+- Calculate remaining balance automatically.
+- Delete transactions.
+- Form validation.
+- Friendly empty-state message.
+- Responsive design for different devices.
+
+## Project Structure
+
+Income-Expense-Tracker/
+│
+├── index.html
+├── style.css
+├── script.js
+├── README.md
+│
+└── screenshots/
+    ├── ![alt text](Dashboard.png)
+    ├──![alt text](<Add Transaction-1.png>)
+    |__![alt text](<Transaction History.png>)
+## Screenshots
+
+### Dashboard
+c:\Users\ELCOT\Pictures\Screenshots\Dashboard.png
+
+### Add Transaction 
+c:\Users\ELCOT\Pictures\Screenshots\Add Transaction.png
+
+### Transaction History
+![alt text](<Transaction History-1.png>)
+
+## How to Run Locally
+
+1. Download or clone this repository.
+2. Open the folder in VS Code.
+3. Open index.html.
+4. Run using Live Server.
+5. Start adding transactions.
+
+## Balance Calculation
+
+Balance = Total Income - Total Expenses
+
+Example:
+
+Total Income: ₹5000
+Total Expenses: ₹800
+Balance: ₹4200
+
+## AI Assistance
+
+AI Tool Used: ChatGPT
+
+ChatGPT was used for:
+- Understanding HTML structure.
+- Getting CSS design ideas.
+- Learning JavaScript concepts.
+- Understanding DOM manipulation.
+- Debugging errors.
+- Understanding form validation.
+- Preparing project documentation.
+
+The generated code was reviewed and studied
+to understand its functionality.
+
+## Future Improvements
+
+- Save transactions using Local Storage.
+- Add dark and light mode.
+- Export transactions as CSV.
+- Add category-wise expense charts.
+
+## Conclusion
+
+This project helped me understand HTML, CSS,
+JavaScript, DOM manipulation, event handling,
+form validation and responsive web design.
